@@ -1,0 +1,2 @@
+# Botscript-
+All ai
